@@ -1,3 +1,5 @@
+There are many options to write a xAPI statement. A few options:
+
 # xAPI Lab Form
 
 1. Go to https://adlnet.github.io/xapi-lab/.
