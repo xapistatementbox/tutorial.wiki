@@ -6,6 +6,35 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 2. Fill out the form
 3. Get the statement from the Statement Editor box.
 
+```json
+{
+    "actor": {
+        "mbox": "mailto:guest@URL.url",
+        "objectType": "Agent"
+    },
+    "verb": {
+        "id": "http://adlnet.gov/expapi/verbs/launched",
+        "display": {
+            "en-US": "launched"
+        }
+    },
+    "object": {
+        "id": "http://adlnet.gov/expapi/activities/example",
+        "definition": {
+            "name": {
+                "en-US": "Example Activity"
+            },
+            "description": {
+                "en-US": "Example activity description"
+            },
+            "type": "https://xapistatementbox.github.io"
+        },
+        "objectType": "Activity"
+    }
+}
+```
+
+
 # Editor
 
 1. Open a text editor.
