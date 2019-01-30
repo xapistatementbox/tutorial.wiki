@@ -38,7 +38,7 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 
 The above example writes this statement:
 
-     {
+    {
     "actor": {
         "objectType": "Agent",
         "name": "Guest",
@@ -59,5 +59,7 @@ The above example writes this statement:
             }
         }
     }
-}
+    }
+
+
 
