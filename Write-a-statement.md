@@ -36,5 +36,28 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 
     `JSON.stringify(statement, null, 4)`
 
+The above example writes this statement:
 
+`{`
+    `"actor": {`
+        `"objectType": "Agent",`
+        `"name": "Guest",`
+        `"mbox_sha1sum": "eebc17aa5e5dbf9a5a291d47063c6d296f3ebd62"`
+    `},`
+    `"verb": {`
+        `"id": "http://adlnet.gov/expapi/verbs/launched",`
+        `"display": {`
+            `"en-US": "launched"`
+        `}`
+    `},`
+    `"object": {`
+        `"objectType": "Activity",`
+        `"id": "https://xapi.xlearnlab.com/demos/statementcreate.html",`
+        `"definition": {`
+            `"name": {`
+                `"en-US": "Demo"`
+            `}`
+        `}`
+    `}`
+`}`
 
