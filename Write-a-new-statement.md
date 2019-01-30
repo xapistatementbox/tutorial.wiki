@@ -9,7 +9,7 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 # Editor
 
 1. Open a text editor.
-2. Write the statement as JSON.
+2. Write the statement from scratch as JSON.
 
 # Code (xAPI Wrapper/JavaScript)
 
