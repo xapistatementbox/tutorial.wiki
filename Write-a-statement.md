@@ -16,7 +16,7 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 1. Create a HTML page.
 2. Download script from https://github.com/adlnet/xAPIWrapper and embed.
 
-   `<script type="text/javascript" src="js/xapiwrapper.min.js"></script>`
+   ```javascript<script type="text/javascript" src="js/xapiwrapper.min.js"></script>```
 
 3. Add JavaScript to create statement.
 
