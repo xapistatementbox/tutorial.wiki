@@ -6,4 +6,4 @@ Welcome!
 
 * **Validate a statement.** Before sending a statement to the LRS, it's a good practice to validate the statement.
 
-* **Send a statement.** A valid statement can be sent to the LRS.
+* **Send a statement.** A valid statement can be sent to the LRS using an API call.
