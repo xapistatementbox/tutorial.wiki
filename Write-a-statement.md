@@ -9,7 +9,9 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 ```json
 {
     "actor": {
-        "mbox": "mailto:guest@URL.url",
+        "account": {
+            "name": "Guest"
+        },
         "objectType": "Agent"
     },
     "verb": {
@@ -29,7 +31,6 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
     }
 }
 ```
-
 
 # Editor
 
