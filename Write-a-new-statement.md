@@ -30,7 +30,9 @@
 
    `);`
 
+4.  Get string from the JSON object.
 
+    `JSON.stringify(statement, null, 4)`
 
 
 
