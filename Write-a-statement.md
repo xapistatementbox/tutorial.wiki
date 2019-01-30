@@ -20,12 +20,12 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 
 3. Add JavaScript to create statement.
 
-   ` //define the xapi statement being sent from scratch`
-    `var statement = new ADL.XAPIStatement(`
-    `new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@[DOMAIN]'), 'Guest'),`
-    `new ADL.XAPIStatement.Verb('http://adlnet.gov/expapi/verbs/launched', 'launched'),`
-    `new ADL.XAPIStatement.Activity('https://[URLID]', 'Demo')`
-    `);`
+    //define the xapi statement being sent from scratch
+    var statement = new ADL.XAPIStatement(
+    new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@[DOMAIN]'), 'Guest'),
+    new ADL.XAPIStatement.Verb('http://adlnet.gov/expapi/verbs/launched', 'launched'),
+    new ADL.XAPIStatement.Activity('https://[URLID]', 'Demo')
+    );
 
 4.  Get string from the JSON object.
 
