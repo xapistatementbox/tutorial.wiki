@@ -11,8 +11,14 @@
 
 # Code using a library
 
-1. Open a text editor.
-2. Write the statement as JSON.
+1. Create a HTML page.
+2. Embed these scripts:
+`   <script type="text/javascript" src="../js/cryptojs_v3.1.2.js"></script>`
+   `<script type="text/javascript" src="../js/xapiwrapper.min.js"></script>`
+
+
+
+
 
 
 
