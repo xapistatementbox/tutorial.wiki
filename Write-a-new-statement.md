@@ -9,7 +9,7 @@
 1. Open a text editor.
 2. Write the statement as JSON.
 
-# Code (JavaScript)
+# Code (xAPI Wrapper/JavaScript)
 
 1. Create a HTML page.
 2. Download script from https://github.com/adlnet/xAPIWrapper and embed.
