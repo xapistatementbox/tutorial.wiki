@@ -1,4 +1,4 @@
-There are many options to write a xAPI statement. A few options:
+As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), there are many options to write a statement. 
 
 # xAPI Lab Form
 
