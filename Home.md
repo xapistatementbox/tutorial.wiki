@@ -1,8 +1,6 @@
 Welcome!
 
-How to start getting from an idea to a valid statement?
-
-**Steps:**
+**How to start getting from an idea to a valid statement?**
 
 * **Get your Learning Record Store (LRS) credentials.** You can sign up for a (free) hosted LRS or you can install (or even build) your own. To send and read statements, you need the URL of your LRS Endpoint, your Basic Auth Key and the Basic Auth Secret.
 
