@@ -12,5 +12,5 @@ Welcome!
 
 A simple statement starts with an actor, a verb and an object. For some learning experiences, more data needs to be saved in the statement.
 
-The xAPI Cohort Spring 2019 team-statement-box works on a GitHub Repository with reference statements (https://github.com/xapistatementbox/statements). These statements may be used to write or customize statements.
+The xAPI Cohort Spring 2019 team-statement-box works on a GitHub Repository with example statements (https://github.com/xapistatementbox/statements). These statements can be used to write or customize statements. 
 
