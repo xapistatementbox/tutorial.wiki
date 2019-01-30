@@ -2,5 +2,17 @@
 
 1. Go to https://adlnet.github.io/xapi-lab/.
 2. Fill out the form
-3. Copy the statement from the Statement Editor box.
+3. Get the statement from the Statement Editor box.
+
+# Editor
+
+1. Open a text editor.
+2. Write the statement as JSON.
+
+# Code using a library
+
+1. Open a text editor.
+2. Write the statement as JSON.
+
+
 
