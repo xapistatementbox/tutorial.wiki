@@ -4,3 +4,6 @@ Welcome!
 
 * **Write a statement.** You can write a statement filling out the xAPI Lab Form, using JavaScript and the xAPI Wrapper or entering a statement manually in any text editor.
 
+* **Validate a statement.** Before sending a statement to the LRS, it's a good practice to validate the statement.
+
+* **Send a statement.** A valid statement can be sent to the LRS.
