@@ -10,4 +10,7 @@ Welcome!
 
 * **Send a statement.** A valid statement can be sent to the LRS using an API call.
 
+A simple statement starts with an actor, a verb and an object. For some learning experiences, more data needs to be saved in the statement.
+
+The xAPI Cohort Spring 2019 team-statement-box works on a GitHub Repository with reference statements. These statements may be used to write or customize statements for common or new learning experiences.
 
