@@ -18,7 +18,8 @@
 
 3. Add JavaScript to create statement.
 
-   `/define the xapi statement being sent from scratch`
+   `/define the xapi statement being sent from scratch`  
+
    `var statement = new ADL.XAPIStatement(`
 
    `new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@[DOMAIN]'), 'Guest'),`
