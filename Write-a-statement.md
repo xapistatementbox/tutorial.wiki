@@ -50,9 +50,9 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
 ```javascript
     //define the xapi statement being sent from scratch
     var statement = new ADL.XAPIStatement(
-    new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@[DOMAIN]'), 'Guest'),
+    new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@URL.url'), 'Guest'),
     new ADL.XAPIStatement.Verb('http://adlnet.gov/expapi/verbs/launched', 'launched'),
-    new ADL.XAPIStatement.Activity('https://[URLID]', 'Demo')
+    new ADL.XAPIStatement.Activity('https://xapistatementbox.github.io', 'Demo')
     );
 ```
 
@@ -76,7 +76,7 @@ The above example writes this statement:
     },
     "object": {
         "objectType": "Activity",
-        "id": "https://xapi.xlearnlab.com/demos/statementcreate.html",
+        "id": "https://xapistatementbox.github.io",
         "definition": {
             "name": {
                 "en-US": "Demo"
