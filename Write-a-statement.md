@@ -20,6 +20,11 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
     },
     "object": {
         "id": "https://xapistatementbox.github.io",
+        "definition": {
+            "description": {
+                "en-US": "Demo"
+            }
+        },
         "objectType": "Activity"
     }
 }
