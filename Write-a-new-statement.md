@@ -12,17 +12,18 @@
 # Code (JavaScript)
 
 1. Create a HTML page.
-2. Embed these scripts:
+2. Download script from https://github.com/adlnet/xAPIWrapper and embed.
 
-   `<script type="text/javascript" src="../js/cryptojs_v3.1.2.js"></script>`
-   `<script type="text/javascript" src="../js/xapiwrapper.min.js"></script>`
+   `<script type="text/javascript" src="js/xapiwrapper.min.js"></script>`
 
-/define the xapi statement being sent from scratch
-var statement = new ADL.XAPIStatement(
-new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@xlearnlab.com'), 'Guest'),
-new ADL.XAPIStatement.Verb('http://adlnet.gov/expapi/verbs/launched', 'launched'),
-new ADL.XAPIStatement.Activity('https://xapi.xlearnlab.com/demos/statementcreate.html', 'Demo')
-);
+3. Add JavaScript to create statement.
+
+   `/define the xapi statement being sent from scratch`
+   `var statement = new ADL.XAPIStatement(`
+   `new ADL.XAPIStatement.Agent(ADL.XAPIWrapper.hash('mailto:guest@[DOMAIN]'), 'Guest'),`
+   `new ADL.XAPIStatement.Verb('http://adlnet.gov/expapi/verbs/launched', 'launched'),`
+   `new ADL.XAPIStatement.Activity('https://[URLID]', 'Demo')`
+   `);`
 
 
 
