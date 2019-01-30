@@ -19,16 +19,7 @@ As a xAPI statement is a JSON object sent to the Learning Record Store (LRS), th
         }
     },
     "object": {
-        "id": "http://adlnet.gov/expapi/activities/example",
-        "definition": {
-            "name": {
-                "en-US": "Example Activity"
-            },
-            "description": {
-                "en-US": "Example activity description"
-            },
-            "type": "https://xapistatementbox.github.io"
-        },
+        "id": "https://xapistatementbox.github.io",
         "objectType": "Activity"
     }
 }
